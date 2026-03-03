@@ -19,7 +19,7 @@
     "markdown": "^0.5.0",
     "mongodb": "2.0.42",
     "morgan": "~1.7.0",
-    "multer": "0.1.6",
+    "multer": "2.1.0",
     "passport": "^0.3.2",
     "passport-github": "^1.1.0",
     "serve-favicon": "~2.3.0"
